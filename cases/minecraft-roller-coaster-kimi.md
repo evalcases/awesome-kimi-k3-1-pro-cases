@@ -10,7 +10,7 @@ A Minecraft-style roller coaster built from about 19.5 million solid voxels acro
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js, Voxel |
 | Author | [@KimiProduct](https://x.com/KimiProduct) |
-| Original post | 18k views · 455 likes · 26 reposts · 58 bookmarks · 56 replies (as of 2026-12-29) |
+| Original post | 21k views · 493 likes · 28 reposts · 68 bookmarks · 63 replies (as of 2026-12-30) |
 
 ## Output
 

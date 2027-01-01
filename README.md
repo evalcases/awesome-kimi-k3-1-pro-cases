@@ -8,11 +8,12 @@ The best real-world Kimi K3.1 Pro outputs people posted, picked by [EvalCases](h
 **Released:** 2026-10-24  
 **On EvalCases:** https://www.evalcases.com/models/kimi-k3-1-pro
 
-## Cases (2)
+## Cases (3)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minecraft-roller-coaster-kimi"><img src="assets/thumbs/minecraft-roller-coaster-kimi.jpg" width="200" alt="Minecraft-Style Voxel Roller Coaster Through Themed Worlds"></a><br><a href="cases/minecraft-roller-coaster-kimi.md">Minecraft-Style Voxel Roller Coaster Through Themed Worlds</a> · 👍 492</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/los-angeles-full-scale-blender-city"><img src="assets/thumbs/los-angeles-full-scale-blender-city.jpg" width="200" alt="Full-Scale Los Angeles Recreated in Blender"></a><br><a href="cases/los-angeles-full-scale-blender-city.md">Full-Scale Los Angeles Recreated in Blender</a> · 👍 367</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-kimi-k3-1-pro-2125444115592536325"><img src="assets/thumbs/gapscan-kimi-k3-1-pro-2125444115592536325.jpg" width="200" alt="Kimi K3.1 Pro: Kimi K3.1 Pro with Pi Harness vs Kimi K3.1 Pro in Opencode vs DeepSeek"></a><br><a href="cases/gapscan-kimi-k3-1-pro-2125444115592536325.md">Kimi K3.1 Pro: Kimi K3.1 Pro with Pi Harness vs Kimi K3.1 Pro in Opencode vs DeepSeek</a> · 👍 112</td>
 </tr>
 </table>
